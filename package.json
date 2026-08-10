@@ -1,0 +1,9 @@
+{
+  "name": "bloomerang-in-kind-gift-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shareable Vercel-hosted in-kind gift form for a Bloomerang test environment.",
+  "engines": {
+    "node": ">=20"
+  }
+}
